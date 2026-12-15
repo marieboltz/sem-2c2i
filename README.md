@@ -1,4 +1,4 @@
-# Site interne de l'axe 2C2I – BETA Strasbourg
+# Site interne du groupe 2C2I – BETA Strasbourg
 
 Proposition de site pour le groupe, sur le modèle d'un site de séminaire interne. Aucun membre du groupe n'y est nommé.
 
