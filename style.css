@@ -1,0 +1,51 @@
+/* Mise en forme commune à toutes les pages du site */
+:root {
+  --fond: #ffffff;
+  --texte: #1f2328;
+  --discret: #59636e;
+  --trait: #d1d9e0;
+  --lien: #0969da;
+  --bloc: #f6f8fa;
+  --accent: #b5452f;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+header { border-bottom: 1px solid var(--trait); background: var(--bloc); }
+.bandeau, main, footer { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+.bandeau { padding-top: 22px; padding-bottom: 14px; }
+.titre-site { font-size: 22px; font-weight: 600; margin: 0; }
+.sous-titre { color: var(--discret); margin: 2px 0 14px; font-size: 15px; }
+nav a {
+  display: inline-block; margin-right: 18px; padding: 6px 0;
+  color: var(--texte); text-decoration: none; font-weight: 600; font-size: 15px;
+  border-bottom: 2px solid transparent;
+}
+nav a:hover { border-bottom-color: var(--trait); }
+nav a.ici { border-bottom-color: var(--accent); }
+main { padding-top: 28px; padding-bottom: 48px; }
+h1 { font-size: 30px; line-height: 1.25; margin: 0 0 16px; }
+h2 { font-size: 22px; margin: 36px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--trait); }
+h3 { font-size: 18px; margin: 24px 0 8px; }
+a { color: var(--lien); }
+table { border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 16px; }
+th, td { text-align: left; padding: 8px 12px; border: 1px solid var(--trait); vertical-align: top; }
+th { background: var(--bloc); }
+.seance { border: 1px solid var(--trait); border-radius: 6px; padding: 14px 18px; margin: 14px 0; }
+.seance .quand { color: var(--accent); font-weight: 600; font-size: 15px; margin: 0 0 2px; }
+.seance .qui { font-weight: 600; margin: 0; }
+.seance .quoi { margin: 4px 0 0; color: var(--discret); }
+.note { background: var(--bloc); border-left: 4px solid var(--accent); padding: 10px 16px; margin: 18px 0; }
+.a-completer { background: #fff8c5; padding: 0 4px; border-radius: 3px; }
+footer { border-top: 1px solid var(--trait); color: var(--discret); font-size: 14px; padding-top: 16px; padding-bottom: 32px; }
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  table { font-size: 14px; }
+  th, td { padding: 6px 8px; }
+}
